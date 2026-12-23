@@ -11,5 +11,18 @@
   "wayfarer.precipitation.snow": "Snowfall",
   "wayfarer.precipitation.rain": "Rainfall",
   "wayfarer.precipitation.dry": "No rain",
-  "modmenu.descriptionTranslation.wayfarer": "RPG-style titles when entering a new biome or dimension, without spamming you at every border."
+  "modmenu.descriptionTranslation.wayfarer": "RPG-style titles when entering a new biome or dimension, without spamming you at every border.",
+  "wayfarer.waystone": "Waystone",
+  "wayfarer.config.title": "Wayfarer — Settings",
+  "wayfarer.config.enabled": "Enable Wayfarer",
+  "wayfarer.config.biomes": "Biome titles",
+  "wayfarer.config.dimensions": "Dimension titles",
+  "wayfarer.config.climate": "Climate line",
+  "wayfarer.config.waystones": "Waystone names",
+  "wayfarer.config.underground": "Underground: cave biomes only",
+  "wayfarer.config.sound": "Sound",
+  "wayfarer.config.test": "Preview title",
+  "wayfarer.config.test_title": "Jungle",
+  "wayfarer.config.test_sub": "Hot · Humid",
+  "wayfarer.config.file": "Delays, colors, sizes: edit config/wayfarer.json"
 }

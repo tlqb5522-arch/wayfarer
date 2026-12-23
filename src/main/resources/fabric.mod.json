@@ -4,12 +4,19 @@
   "version": "${version}",
   "name": "Wayfarer",
   "description": "Tiêu đề kiểu RPG khi vào vùng sinh thái hay chiều không gian mới, không làm phiền khi đi qua lại ranh giới.",
-  "authors": ["Tran Quoc"],
+  "authors": [
+    "Tran Quoc"
+  ],
   "license": "MIT",
   "icon": "assets/wayfarer/icon.png",
   "environment": "client",
   "entrypoints": {
-    "client": ["com.tranquoc.wayfarer.Wayfarer"]
+    "client": [
+      "com.tranquoc.wayfarer.Wayfarer"
+    ],
+    "modmenu": [
+      "com.tranquoc.wayfarer.ModMenuEntry"
+    ]
   },
   "depends": {
     "fabricloader": ">=0.20.1",

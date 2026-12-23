@@ -25,6 +25,10 @@ public final class WayfarerConfig {
     public boolean showDimensions = true;
     /** Dòng phụ dưới tên vùng: khí hậu (Lạnh giá · Có tuyết...). */
     public boolean showClimate = true;
+    /** Tên trạm dịch chuyển (Waystones...) khi tới gần trạm. */
+    public boolean showWaystones = true;
+    /** Một trạm đã hiện tên thì trong chừng này tick không hiện lại. */
+    public int waystoneCooldownTicks = 6000;
 
     // ---- chống làm phiền ----
     /** Phải ở trong vùng mới liên tục chừng này tick thì mới hiện tên. */
@@ -81,6 +85,10 @@ public final class WayfarerConfig {
         }
         instance = loaded != null ? loaded : new WayfarerConfig();
         instance.sanitize();
+        save();
+    }
+
+    public static void save() {
         try (Writer writer = Files.newBufferedWriter(FILE, StandardCharsets.UTF_8)) {
             GSON.toJson(instance, writer);
         } catch (IOException e) {
@@ -97,6 +105,7 @@ public final class WayfarerConfig {
         minorStayTicks = Math.max(stayTicks, minorStayTicks);
         minGapTicks = Math.max(0, minGapTicks);
         repeatCooldownTicks = Math.max(0, repeatCooldownTicks);
+        waystoneCooldownTicks = Math.max(0, waystoneCooldownTicks);
         fadeInTicks = Math.max(1, fadeInTicks);
         holdTicks = Math.max(1, holdTicks);
         fadeOutTicks = Math.max(1, fadeOutTicks);

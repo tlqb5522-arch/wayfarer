@@ -40,6 +40,7 @@ public final class TitleTracker {
         candidate = null;
         settled = null;
         history.clear();
+        Waystones.reset();
         TitleRenderer.clear();
     }
 
@@ -69,6 +70,15 @@ public final class TitleTracker {
                 TitleRenderer.show(Names.dimension(dim), null, true);
                 play(cfg.dimensionSound, 1.0F);
                 lastTitle = ticks;
+            }
+        }
+        if (cfg.showWaystones && ticks % 10 == 0 && ticks - dimensionSince > DIMENSION_DELAY) {
+            net.minecraft.network.chat.Component name = Waystones.check(mc, ticks);
+            if (name != null) {
+                TitleRenderer.show(name, net.minecraft.network.chat.Component.translatable("wayfarer.waystone"), false);
+                play(cfg.biomeSound, 0.9F);
+                lastTitle = ticks;
+                return;
             }
         }
         if (!cfg.showBiomes || ticks % 5 != 0 || ticks - dimensionSince < DIMENSION_DELAY + AFTER_DIMENSION) {

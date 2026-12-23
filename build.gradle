@@ -10,6 +10,16 @@ base {
     archivesName = project.archives_base_name
 }
 
+// Khung rỗng Mod Menu (src/modmenustubs): chỉ để biên dịch nút cấu hình, không đóng gói (có Mod Menu thì dùng mod thật).
+sourceSets {
+    modmenustubs {
+        compileClasspath += configurations.compileClasspath
+    }
+    main {
+        compileClasspath += sourceSets.modmenustubs.output
+    }
+}
+
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"

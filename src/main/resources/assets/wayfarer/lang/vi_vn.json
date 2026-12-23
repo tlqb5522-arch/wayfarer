@@ -1,0 +1,15 @@
+{
+  "wayfarer.dimension.minecraft.overworld": "Thế Giới Chính",
+  "wayfarer.dimension.minecraft.the_nether": "Nether",
+  "wayfarer.dimension.minecraft.the_end": "End",
+  "wayfarer.climate": "%s · %s",
+  "wayfarer.temperature.freezing": "Băng giá",
+  "wayfarer.temperature.cold": "Lạnh",
+  "wayfarer.temperature.mild": "Ôn hòa",
+  "wayfarer.temperature.warm": "Ấm áp",
+  "wayfarer.temperature.hot": "Nóng bức",
+  "wayfarer.precipitation.snow": "Có tuyết",
+  "wayfarer.precipitation.rain": "Có mưa",
+  "wayfarer.precipitation.dry": "Khô hạn",
+  "modmenu.descriptionTranslation.wayfarer": "Tiêu đề kiểu RPG khi vào vùng sinh thái hay chiều không gian mới, không làm phiền khi đi qua lại ranh giới."
+}

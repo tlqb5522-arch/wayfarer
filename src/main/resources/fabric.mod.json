@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "wayfarer",
+  "version": "${version}",
+  "name": "Wayfarer",
+  "description": "Tiêu đề kiểu RPG khi vào vùng sinh thái hay chiều không gian mới, không làm phiền khi đi qua lại ranh giới.",
+  "authors": ["Tran Quoc"],
+  "license": "MIT",
+  "icon": "assets/wayfarer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tranquoc.wayfarer.Wayfarer"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "conflicts": {
+    "travellers-titles": "*",
+    "travelerstitles": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "wayfarer.dimension.minecraft.overworld": "The Overworld",
+  "wayfarer.dimension.minecraft.the_nether": "The Nether",
+  "wayfarer.dimension.minecraft.the_end": "The End",
+  "wayfarer.climate": "%s · %s",
+  "wayfarer.temperature.freezing": "Freezing",
+  "wayfarer.temperature.cold": "Cold",
+  "wayfarer.temperature.mild": "Mild",
+  "wayfarer.temperature.warm": "Warm",
+  "wayfarer.temperature.hot": "Hot",
+  "wayfarer.precipitation.snow": "Snowfall",
+  "wayfarer.precipitation.rain": "Rainfall",
+  "wayfarer.precipitation.dry": "No rain",
+  "modmenu.descriptionTranslation.wayfarer": "RPG-style titles when entering a new biome or dimension, without spamming you at every border."
+}

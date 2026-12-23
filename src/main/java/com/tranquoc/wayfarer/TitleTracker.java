@@ -141,6 +141,6 @@ public final class TitleTracker {
             return;
         }
         Minecraft.getInstance().getSoundManager().play(
-                SimpleSoundInstance.forUI(SoundEvent.createVariableRangeEvent(id), pitch, cfg.soundVolume));
+                SimpleSoundInstance.forUI(net.minecraft.core.Holder.direct(SoundEvent.createVariableRangeEvent(id)), pitch, cfg.soundVolume));
     }
 }

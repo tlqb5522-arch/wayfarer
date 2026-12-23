@@ -27,6 +27,6 @@ public final class Wayfarer implements ClientModInitializer {
             TitleTracker.reset();
         });
         ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> TitleTracker.reset());
-        HudElementRegistry.addLast(id("titles"), (graphics, delta) -> TitleRenderer.extract(graphics));
+        HudElementRegistry.addLast(id("titles"), graphics -> TitleRenderer.extract(graphics));
     }
 }

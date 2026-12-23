@@ -43,8 +43,11 @@ public final class ConfigScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    public void extractRenderState(GuiGraphicsExtractor graphics){
+        final int mouseX = graphics.mouseX();
+        final int mouseY = graphics.mouseY();
+        final float delta = graphics.partialTicks();
+        super.extractRenderState(graphics);
         graphics.centeredText(this.font, this.title, this.width / 2, 15, 0xFFFFFFFF);
         graphics.centeredText(this.font, Component.translatable("wayfarer.config.file"), this.width / 2, this.height - 42, 0xFFA0A0A0);
         TitleRenderer.extract(graphics);

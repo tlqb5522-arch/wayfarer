@@ -42,7 +42,7 @@ public final class WayfarerConfig {
     public int minGapTicks = 400;
     /** Một vùng đã hiện thì trong chừng này tick không hiện lại (mặc định 5 phút). */
     public int repeatCooldownTicks = 6000;
-    /** Dưới lòng đất (không thấy trời) chỉ hiện các vùng hang động. */
+    /** Dưới lòng đất chỉ hiện các vùng hang động. Dưới tán cây, trong nhà vẫn tính là mặt đất. */
     public boolean undergroundOnlyCaveBiomes = true;
     public List<String> caveBiomes = new ArrayList<>(List.of(
             "minecraft:lush_caves", "minecraft:dripstone_caves", "minecraft:deep_dark"));
